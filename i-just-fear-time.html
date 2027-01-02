@@ -94,22 +94,69 @@
       margin-top: 6px;
     }
 
-/* Desktop gallery */
+/* Desktop project layout */
 
 .project-images {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
   gap: 20px;
-  min-height: 100vh;
   padding: 40px;
   box-sizing: border-box;
+  opacity: 0.32;
+  filter: blur(2px) grayscale(20%);
+  z-index: 0;
 }
 
 .project-images img {
   width: 40vw;
   height: auto;
   display: block;
+  cursor: pointer;
+}
+
+/* Project introduction */
+
+.project-intro {
+  position: relative;
+  z-index: 1;
+  width: 34vw;
+  margin-left: 19.5vw;
+  padding-top: 145px;
+  padding-bottom: 100px;
+  box-sizing: border-box;
+}
+
+.project-label {
+  color: #777;
+  font-size: 11px;
+  font-weight: 400;
+  margin: 0 0 18px;
+}
+
+.project-intro h2 {
+  color: #111;
+  font-size: 34px;
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0 0 38px;
+}
+
+.project-description p {
+  color: #444;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 2;
+  margin: 0 0 28px;
+}
+
+.project-description p:last-child {
+  margin-top: 42px;
+  margin-bottom: 0;
 }
 
 /* Mobile gallery is hidden on desktop */
@@ -288,10 +335,25 @@
 
   </div>
 
+  <div class="project-intro">
+    <p class="project-label">01 / PROJECT</p>
+
+    <h2>I Just Fear Time</h2>
+
+    <div class="project-description">
+      <p>《I Just Fear Time》是一个长期的项目，拍摄我从不同废弃城市建筑中拾得的物品。</p>
+
+      <p>在打算以项目为目的整理这些物品前，我并未认真思考过当时拿回它们的出发点；后来在一次日常对时间的悲观遐想中我逐渐感知到了意义——在那些承载日常生活或是娱乐消遣的建筑中，遗落的物品随着空间的废弃失去了名字、功能和用途。那它们此刻还能代表什么？还能代表自己吗。当我走进那些被意义“抛弃”的建筑，无意拾起它们的那一瞬间、还没有反应过来目的那一瞬间；它们是否重新拥有了名字？但这显然不重要。当下存在、当下也一直在消失 对吗？我们真的拥有过这些吗。</p>
+
+      <p>我常常对事物感到恐惧，但最后我发现我其实只是对时间感到恐惧。</p>
+    </div>
+    
+  </div>
+
   <div class="project-images">
-  <img src="ruins-010.jpg">
-  <img src="ruins-020.jpg">
-</div>
+    <img src="ruins-010.jpg">
+    <img src="ruins-020.jpg">
+  </div>
 
   <div class="mobile-gallery">
 
